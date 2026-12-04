@@ -647,7 +647,7 @@
     "category": "cat_32",
     "title": "石垢",
     "description": "石2000個前後 w14 /1000円\n石3450個前後 w14 /2000円\n\n\n※アバター性別はほとんどが女性です",
-    "price": "1000円～3000円",
+    "price": "1000円～2000円",
     "status": "sale",
     "image": "",
     "sort": 54,
@@ -745,10 +745,11 @@
     "category": "cat_40",
     "title": "石垢",
     "description": "石73万前後",
-    "price": "3000円",
+    "price": "4000円",
     "status": "sale",
     "image": "",
-    "sort": 63
+    "sort": 63,
+    "url": ""
   },
   {
     "id": 64,
