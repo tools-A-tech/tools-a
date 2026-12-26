@@ -143,6 +143,11 @@
         .saimatsu-banner:hover{transform:translateY(-2px);box-shadow:0 9px 26px rgba(0,0,0,.27)}
         .saimatsu-banner:focus-visible{outline:3px solid #64c4ff;outline-offset:4px}
         @media(max-width:650px){.saimatsu-banner{border-radius:9px;margin-bottom:20px}}
+        /* 年末年始 PayPay送金先のお知らせ（画像のみ・リンクなし） */
+        .saimatsu-banner{margin-bottom:10px}
+        .payment-notice-banner{display:block;width:100%;margin:0 0 24px;border-radius:14px;overflow:hidden;line-height:0;border:1px solid rgba(255,255,255,.12)}
+        .payment-notice-banner img{display:block;width:100%;height:auto}
+        @media(max-width:650px){.saimatsu-banner{margin-bottom:8px}.payment-notice-banner{border-radius:9px;margin-bottom:20px}}
     </style>
 </head>
 <body>
@@ -168,6 +173,10 @@
 <a class="saimatsu-banner" href="https://tools-a-tech.github.io/saimatsu/" target="_blank" rel="noopener noreferrer" aria-label="管理者のスマホに眠っていたアカウント大放出！ 歳末SALE特設ページを見る">
   <img src="saimatsu_sale_banner.webp" width="1800" height="248" loading="eager" decoding="async" alt="管理者のスマホに眠ってたアカウント大放出！ 歳末SALE 特設ページはこちら" />
 </a>
+<!-- 年末年始のお知らせ：画像のみ（リンクなし） -->
+<div class="payment-notice-banner">
+  <img src="notice_02_white_red.webp" width="1800" height="248" loading="eager" decoding="async" alt="お知らせ：PayPayでお支払いの常連のお客様へ。年末年始は送金先PayPay IDが変わる場合があります。直接送金する前に、DM・LINEにて一度ご確認ください。" />
+</div>
 
 <!-- ゲームタイトル一覧 -->
 <div class="game-grid" id="gameContainer">
